@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Earning Dashboard</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+.container{
+max-width:420px;
+margin:auto;
+padding:15px;
+}
+
+.card{
+background:#111827;
+border-radius:15px;
+padding:20px;
+margin-bottom:20px;
+box-shadow:0 0 15px rgba(0,255,150,0.2);
+}
+
+.title{
+font-size:18px;
+margin-bottom:10px;
+opacity:0.8;
+}
+
+.balance{
+font-size:32px;
+color:#00ff99;
+}
+
+button{
+width:100%;
+padding:15px;
+border:none;
+border-radius:10px;
+font-size:16px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.claim-btn{
+background:linear-gradient(45deg,#ff9800,#ff5722);
+color:white;
+}
+
+.watch-btn{
+background:linear-gradient(45deg,#00c853,#009688);
+color:white;
+}
+
+.withdraw-btn{
+background:linear-gradient(45deg,#2979ff,#00bcd4);
+color:white;
+}
+
+input{
+width:100%;
+padding:12px;
+border-radius:10px;
+border:none;
+margin-top:10px;
+}
+
+.footer{
+text-align:center;
+opacity:0.6;
+margin-top:20px;
+font-size:12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Wallet -->
+<div class="card">
+<div class="title">My Wallet</div>
+<div class="balance">₹ <span id="wallet">0.00</span></div>
+</div>
+
+<!-- Daily Bonus -->
+<div class="card">
+<div class="title">Daily Bonus</div>
+<p>1 Day Streak - Earn ₹0.25</p>
+<button class="claim-btn" onclick="claimBonus()">Claim ₹0.25 Bonus</button>
+</div>
+
+<!-- Watch Ad -->
+<div class="card">
+<div class="title">Watch & Earn</div>
+<p>Earn ₹0.50 per ad</p>
+<button class="watch-btn" onclick="watchAd()">Watch Ad - Earn ₹0.50</button>
+</div>
+
+<!-- Withdraw -->
+<div class="card">
+<div class="title">Withdraw Money</div>
+<input type="number" id="withdrawAmount" placeholder="Enter amount">
+<button class="withdraw-btn" onclick="withdraw()">Withdraw</button>
+</div>
+
+<div class="footer">
+Demo Earning Dashboard UI
+</div>
+
+</div>
+
+<script>
+
+let balance = 0;
+
+function updateWallet(){
+document.getElementById("wallet").innerText = balance.toFixed(2);
+}
+
+function claimBonus(){
+balance += 0.25;
+updateWallet();
+alert("Bonus Claimed ₹0.25");
+}
+
+function watchAd(){
+alert("Ad Playing... (Demo 3 sec)");
+setTimeout(()=>{
+balance += 0.50;
+updateWallet();
+alert("You Earned ₹0.50");
+},3000);
+}
+
+function withdraw(){
+let amount = parseFloat(document.getElementById("withdrawAmount").value);
+if(amount <= balance && amount > 0){
+balance -= amount;
+updateWallet();
+alert("Withdraw Successful ₹"+amount);
+}else{
+alert("Insufficient Balance");
+}
+}
+
+</script>
+</body>
+</html>
+<script src="https://pl28727485.effectivegatecpm.com/5f/62/e8/5f62e87970b4ca6a30eb7a3e306e9f48.js"></script><script src="https://pl28727485.effectivegatecpm.com/5f/62/e8/5f62e87970b4ca6a30eb7a3e306e9f48.js"></script><script src="https://pl28727485.effectivegatecpm.com/5f/62/e8/5f62e87970b4ca6a30eb7a3e306e9f48.js"></script>
